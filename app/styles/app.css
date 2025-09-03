@@ -63,7 +63,7 @@
 
 /* ========= BUTTONS ========= */
 .user-btn {
-  background-color: var(--monad-blue);
+  background-color: var(--monad-purple);
   border: 1px solid rgba(255, 255, 255, 0.6);
   border-radius: 8px;
   padding: 10px 5px 10px 20px;
@@ -79,7 +79,7 @@
 
 .user-btn:hover {
   box-shadow: var(--shadow-md);
-  background: var(--monad-purple);
+  background: var(--monad-berry);
 }
 
 .user-btn:only-child {
@@ -123,7 +123,7 @@
 }
 
 .wallet-btn button {
-  background-color: var(--monad-blue);
+  background-color: var(--monad-purple);
   border: 1px solid rgba(255, 255, 255, 0.6);
   border-radius: 8px;
   padding: 10px 20px;
@@ -138,7 +138,7 @@
 
 .wallet-btn button:hover {
   box-shadow: var(--shadow-md);
-  background: var(--monad-purple);
+  background: var(--monad-berry);
 }
 
 .copy-alert {

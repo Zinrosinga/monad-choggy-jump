@@ -14,8 +14,8 @@ export const GAME_CONFIG = {
   
   // Game metadata for smart contract registration
   METADATA: {
-    name: '2048 Game',
-    url: 'https://monad-game-2048.vercel.app',
-    image: 'https://picsum.photos/200'
+    name: 'Monad Choggy Jump',
+    url: 'https://monad-choggy-jump.vercel.app/',
+    image: 'https://ibb.co/Xxzht4fy'
   }
 } as const;
